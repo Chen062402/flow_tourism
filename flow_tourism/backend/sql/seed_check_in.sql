@@ -1,0 +1,1 @@
+-- Deprecated: use backend/scripts/reload_hangzhou_data.py to seed entry_record.

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="52" stroke="#282828" stroke-width="3" />
+  <circle cx="60" cy="60" r="40" stroke="#C04831" stroke-width="2" stroke-dasharray="6 6" />
+  <text x="60" y="68" text-anchor="middle" font-size="22" fill="#282828" font-family="KaiTi, serif">入园</text>
+</svg>

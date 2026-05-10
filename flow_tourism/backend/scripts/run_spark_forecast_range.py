@@ -1,0 +1,23 @@
+from datetime import datetime, timedelta
+import os
+import sys
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parents[1]
+os.environ.setdefault("SPARK_CONF_DIR", str(BASE_DIR / "spark-conf"))
+if str(BASE_DIR) not in sys.path:
+    sys.path.insert(0, str(BASE_DIR))
+
+from app.spark.forecast_job import run_spark_forecast
+
+
+def main() -> None:
+    today = (datetime.utcnow() + timedelta(hours=8)).date()
+    start_date = today + timedelta(days=1)
+    end_date = start_date + timedelta(days=14)
+    run_spark_forecast(start_date, end_date)
+    print("forecast_range", start_date, end_date)
+
+
+if __name__ == "__main__":
+    main()

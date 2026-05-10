@@ -1,0 +1,1 @@
+-- Deprecated: use backend/sql/schema.sql for the full schema.
